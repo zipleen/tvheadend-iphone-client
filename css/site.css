@@ -76,6 +76,10 @@ h2{font-size:clamp(28px,4.4vw,46px);line-height:1.12;margin:0 0 14px;letter-spac
 .donate{text-align:center}.donate p{color:var(--mute);max-width:560px;margin:0 auto 24px}
 .pill{display:inline-block;padding:6px 15px;border-radius:99px;border:1px solid var(--line);background:var(--glass);color:var(--mute);font-size:14px;margin:4px}
 
+/* a row of phone pictures that scrolls sideways */
+.strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:8px max(20px,calc((100% - 1080px)/2)) 28px;scroll-padding-inline:max(20px,calc((100% - 1080px)/2));scrollbar-color:var(--line) transparent}
+.strip img{flex:none;width:min(270px,68vw);height:auto;max-width:none;scroll-snap-align:start;border-radius:26px;border:1px solid var(--line)}
+
 /* other apps */
 .more{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:840px;margin:36px auto 0}
 .more a{display:flex;gap:18px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:22px;background:var(--glass);color:var(--ink);transition:transform .25s,border-color .25s}
