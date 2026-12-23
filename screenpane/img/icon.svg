@@ -1,0 +1,48 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- ScreenPane's icon: a VR headset whose visor is a happy window. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6bff"/><stop offset=".55" stop-color="#c46bf0"/><stop offset="1" stop-color="#ff8fb1"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dcd9f2"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2a5c"/><stop offset="1" stop-color="#17163a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- sparkles -->
+  <g fill="#fff">
+    <path d="M410 66q5 25 30 30q-25 5-30 30q-5-25-30-30q25-5 30-30z" opacity=".95"/>
+    <path d="M92 388q4 18 22 22q-18 4-22 22q-4-18-22-22q18-4 22-22z" opacity=".8"/>
+    <circle cx="452" cy="148" r="6" opacity=".8"/>
+  </g>
+  <!-- shadow -->
+  <ellipse cx="256" cy="432" rx="128" ry="15" fill="#3a1d6e" opacity=".22"/>
+  <!-- head strap and side straps -->
+  <path d="M136 168C150 78 362 78 376 168" fill="none" stroke="#4b4690" stroke-width="30" stroke-linecap="round"/>
+  <rect x="34" y="214" width="72" height="84" rx="28" fill="#4b4690"/>
+  <rect x="406" y="214" width="72" height="84" rx="28" fill="#4b4690"/>
+  <!-- shell, with the notch for the nose -->
+  <path d="M138 142H374Q446 142 446 214V316Q446 388 374 388H330Q304 388 290 366Q276 346 256 346Q236 346 222 366Q208 388 182 388H138Q66 388 66 316V214Q66 142 138 142Z" fill="url(#shell)"/>
+  <!-- visor: a window -->
+  <rect x="92" y="166" width="328" height="168" rx="50" fill="url(#glass)"/>
+  <g>
+    <circle cx="138" cy="194" r="8.5" fill="#ff6b6b"/><circle cx="163" cy="194" r="8.5" fill="#ffd166"/><circle cx="188" cy="194" r="8.5" fill="#5fe0a0"/>
+  </g>
+  <!-- face -->
+  <g fill="#8ff3ff">
+    <ellipse cx="190" cy="248" rx="20" ry="25"/><ellipse cx="322" cy="248" rx="20" ry="25"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="197" cy="238" r="8"/><circle cx="329" cy="238" r="8"/><circle cx="184" cy="257" r="4"/><circle cx="316" cy="257" r="4"/>
+  </g>
+  <path d="M232 262Q256 292 280 262" fill="none" stroke="#8ff3ff" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#ff8fb1" opacity=".85">
+    <ellipse cx="152" cy="284" rx="18" ry="10"/><ellipse cx="360" cy="284" rx="18" ry="10"/>
+  </g>
+  <!-- shine on the glass -->
+  <path d="M330 182H368Q398 182 402 212" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+</svg>

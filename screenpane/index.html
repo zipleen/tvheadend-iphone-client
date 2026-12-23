@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScreenPane – your Mac’s screen in your Steam Frame</title>
+<meta name="description" content="ScreenPane turns the Steam Frame into a big, sharp screen for your Mac. One or two 4K screens, flat or curved. Free and open source.">
+<meta property="og:title" content="ScreenPane">
+<meta property="og:description" content="Your Mac’s screen, floating in your Steam Frame. Free and open source.">
+<meta property="og:image" content="https://tvhclient.com/screenpane/img/icon.png">
+<link rel="icon" href="img/icon.svg">
+<link rel="stylesheet" href="../css/site.css">
+</head><body class="t-pane">
+<nav><div class="wrap">
+  <div class="apps"><a href="/"><img src="/img/tvh/icon.png" alt="">TvhClient</a><a href="/bismon/"><img src="/bismon/img/icon.png" alt="">Bismon</a><a href="/screenpane/" class="on" aria-current="page"><img src="/screenpane/img/icon.svg" alt="">ScreenPane</a></div>
+  <span class="sp"></span>
+  <a class="l" href="#features">Features</a>
+  <a class="l" href="#install">Install</a>
+  <a class="l" href="https://github.com/zipleen/screenpane">GitHub</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <img class="icon" src="img/icon.svg" alt="ScreenPane icon: a smiling VR headset">
+  <br><span class="kicker">ScreenPane · free and open source</span>
+  <h1>Your Mac’s screen, <span class="grad">floating in your Steam Frame.</span></h1>
+  <p class="lead">A big, sharp screen for your Mac, wherever you put the headset on. One or two 4K displays, flat or curved around you.</p>
+  <div class="btns">
+    <a class="btn" href="https://github.com/zipleen/screenpane/releases/latest">Download</a>
+    <a class="btn o" href="https://github.com/zipleen/screenpane">View on GitHub</a>
+  </div>
+  <p class="req">For the Steam Frame in Developer Mode, and a Mac with Apple silicon and macOS 14 or later.</p>
+  <div class="stage">
+    <div class="pair">
+      <img src="img/menu-your-macs.webp" width="900" height="727" alt="The Your Macs page, one card for each saved Mac">
+      <img src="img/menu-screens.webp" width="900" height="727" alt="The Screens page: number of screens, resolution, size, distance and curve">
+    </div>
+    <img class="kb" src="img/keyboard.webp" width="1100" height="380" alt="The floating Mac keyboard">
+  </div>
+</div></header>
+
+<section id="features"><div class="wrap">
+  <h2>A desk that goes where you do</h2>
+  <p class="sub">It uses the Screen Sharing already built into macOS, so there is nothing to install on the Mac. Only the optional microphone needs a small helper.</p>
+  <div class="grid">
+    <div class="card"><span class="ic" aria-hidden="true">🖥️</span><h3>Two 4K screens</h3><p>One or two Mac displays up to 3840×2160 each, in full 4:4:4 colour, so small text stays sharp.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🌀</span><h3>Flat or curved</h3><p>Flat, slightly curved or all around you. Grab a screen to move it, resize it or push it away.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🎮</span><h3>Over your games</h3><p>It is a SteamVR overlay, so the screens stay visible over other VR apps and games.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">⌨️</span><h3>A real Mac keyboard</h3><p>Full-size and floating, with cmd, option, the F keys and Mission Control. Bluetooth and USB keyboards work too.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">👯</span><h3>Two Macs at once</h3><p>Put them side by side, and copy on one to paste on the other.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🔊</span><h3>Sound and microphone</h3><p>Hear the Mac in the headset. Talk to it with the <a href="https://github.com/zipleen/network-microphone">Remote Mic helper</a>.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🔌</span><h3>Wi-Fi or cable</h3><p>Use Wi-Fi, or a USB cable for the best picture. It reconnects by itself and has a live stats panel.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🌙</span><h3>Private</h3><p>The Mac’s own display goes dark while you work. A saved password is encrypted with a PIN.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🕹️</span><h3>Point and click</h3><p>Use the controllers, with a steadied pointer, so your hand can shake a little.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="install"><div class="wrap">
+  <h2>Up and running in four steps</h2>
+  <p class="sub">No app store. Download it, put it on the headset, connect.</p>
+  <ol class="steps">
+    <li>On the Mac, turn on <b>System Settings › General › Sharing › Screen Sharing</b>.</li>
+    <li>Download ScreenPane from the <a href="https://github.com/zipleen/screenpane/releases/latest">releases page</a>.</li>
+    <li>Put it on the Frame. Give the <code>.zip</code> to <a href="https://www.frameloader.com/">Frameloader</a> or <a href="https://github.com/saphid/frame-control">Frame Control</a> (the start command is <code>launch.sh</code>), or use ssh while Steam runs on the Frame:
+<pre><code>scp ScreenPane-*-steam-frame.tar.gz steamos@frame.local:</code></pre>
+<pre><code>ssh steamos@frame.local 'tar xzf ScreenPane-*-steam-frame.tar.gz &amp;&amp; steamos-add-to-steam ~/ScreenPane/ScreenPane'</code></pre></li>
+    <li>In the headset, start <b>ScreenPane</b> from the library, choose “New Mac”, type its address and your account, and connect.</li>
+  </ol>
+  <p class="center"><a href="https://github.com/zipleen/screenpane#readme">Controls, USB cable setup and everything else →</a></p>
+</div></section>
+
+<section><div class="wrap donate">
+  <h2>Found a bug, or have an idea?</h2>
+  <p>ScreenPane is written in Rust and released under the AGPL-3.0. Issues and contributions are welcome.</p>
+  <div class="btns"><a class="btn" href="https://github.com/zipleen/screenpane/issues">Open an issue</a></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>More from the same desk</h2>
+  <div class="more">
+    <a href="/"><img src="/img/tvh/icon.png" alt=""><div><b>TvhClient</b><span>Your tvheadend server on iPhone, iPad and Apple TV.</span></div></a>
+    <a href="/bismon/"><img src="/bismon/img/icon.png" alt=""><div><b>Bismon</b><span>SSH, files, Docker and remote screens for iPhone, iPad and Mac.</span></div></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  © Luis Fernandes · <a href="https://github.com/zipleen/screenpane">Source</a> · <a href="https://github.com/zipleen/screenpane/blob/main/LICENSE">License</a><br>
+  ScreenPane is not made or supported by Apple or Valve.
+</div></footer>
+</body></html>

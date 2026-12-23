@@ -10,54 +10,66 @@
 <meta property="og:image" content="https://tvhclient.com/img/tvh/banner.jpg">
 <link rel="icon" href="img/tvh/icon.png">
 <link rel="stylesheet" href="css/site.css">
-</head><body>
+</head><body class="t-tvh">
 <nav><div class="wrap">
-  <a class="brand" href="#top"><img src="img/tvh/icon.png" alt="">TvhClient</a>
+  <div class="apps"><a href="/" class="on" aria-current="page"><img src="/img/tvh/icon.png" alt="">TvhClient</a><a href="/bismon/"><img src="/bismon/img/icon.png" alt="">Bismon</a><a href="/screenpane/"><img src="/screenpane/img/icon.svg" alt="">ScreenPane</a></div>
   <span class="sp"></span>
-  <a class="l h" href="#features">Features</a>
-  <a class="l h" href="#appletv">Apple TV</a>
-  <a class="l" href="https://github.com/zipleen/tvheadend-iphone-client/issues">Issues</a>
+  <a class="l" href="#features">Features</a>
+  <a class="l" href="#appletv">Apple TV</a>
+  <a class="l" href="#support">Help</a>
   <a class="l" href="#donate">Donate</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
   <img class="icon" src="img/tvh/icon.png" alt="TvhClient icon">
-  <h1>TvhClient</h1>
+  <br><span class="kicker">TvhClient for tvheadend</span>
+  <h1>Your own TV. <span class="grad">Every screen.</span></h1>
   <p class="lead">Your tvheadend server, in your pocket and on your TV. Watch live channels, browse the guide, and schedule, manage and play recordings on iPhone, iPad and Apple TV.</p>
   <div class="btns">
-    <a class="btn" href="https://itunes.apple.com/us/app/tvhclient/id638900112?mt=8&amp;uo=4">Download on the App Store</a>
+    <a class="btn" href="https://apps.apple.com/app/tvhclient/id638900112">Download on the App Store</a>
     <a class="btn o" href="https://github.com/zipleen/tvheadend-iphone-client/issues">Report an issue</a>
   </div>
+  <p class="req">Free. For iPhone and iPad (iOS 16 or later) and Apple TV (tvOS 26.6 or later).</p>
   <div class="shots">
     <img src="img/tvh/iphone-9.jpg" alt="Channels as cards, with what is on now">
     <img src="img/tvh/iphone-4.jpg" alt="The EPG guide, channels down and time across">
-    <img src="img/tvh/iphone-5.jpg" alt="Recordings by day">
+    <img src="img/tvh/iphone-live.jpg" alt="Live TV, rewind it, record it">
   </div>
 </div></header>
 
 <section id="features"><div class="wrap">
   <h2>Everything tvheadend does, one tap away</h2>
-  <p class="sub">Built for people who run their own TV server. Works over your home network or from anywhere.</p>
+  <p class="sub">Built for people who run their own TV server. Works over your home network or from anywhere, with tvheadend 3.2 and up.</p>
   <div class="grid">
-    <div class="card"><h3>Live TV</h3><p>Channel lists and cards with now / next, progress bars and search. Tap a logo and it plays. Timeshift, tracks, channel switcher and Picture in Picture in our own player.</p></div>
-    <div class="card"><h3>A real guide</h3><p>A timeline EPG with channels down and time across. Filter by tag or channel, search by title, tap a programme for details or hold to play or record.</p></div>
-    <div class="card"><h3>Recordings</h3><p>Upcoming, completed, failed, removed and AutoRec rules. Add and edit with the same options as the web UI. Play any recording, seekable.</p></div>
-    <div class="card"><h3>Downloads</h3><p>Copy recordings to your device and watch them offline, on the plane or the train.</p></div>
-    <div class="card"><h3>Remind me</h3><p>A notification before a programme starts. Find the same title elsewhere with “See Again”.</p></div>
-    <div class="card"><h3>Server status</h3><p>Subscriptions, tuner inputs, networks, muxes, services and the server log, right in the app.</p></div>
-    <div class="card"><h3>Two players</h3><p>mpv or VLC behind one player, switchable on the fly, with deinterlacing and hardware decoding.</p></div>
-    <div class="card"><h3>Siri, widgets, CarPlay</h3><p>Shortcuts and Siri for your channels, widgets, and live audio in the car.</p></div>
-    <div class="card"><h3>Multiple servers</h3><p>Add several servers, find them on your network with Bonjour, and keep your playback position in sync through iCloud.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">📺</span><h3>Live TV</h3><p>Channel lists and cards with now / next, progress bars and search. Tap a logo and it plays. Pause and rewind with timeshift, and switch channels without leaving the player.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🗓️</span><h3>A real guide</h3><p>A timeline EPG with channels down and time across. Filter by tag or channel, search by title, tap a programme for details or hold to play or record.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">⏺️</span><h3>Recordings</h3><p>Upcoming, completed, failed, removed and AutoRec rules, with folders. Add and edit with your server’s own settings. Skip commercial breaks marked by comskip.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">⬇️</span><h3>Downloads</h3><p>Copy recordings to your device and watch them offline, on the plane or the train.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">▶️</span><h3>A choice of players</h3><p>VLCKit 4, mpv or AetherEngine (iOS 18 and later), chosen separately for live TV and recordings. All deinterlace. Picture in Picture and a mini player.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">📡</span><h3>On the big screen</h3><p>Cast live channels to a Chromecast, watch in a browser on your network, or control the Apple TV app from your iPhone.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🚗</span><h3>Siri, widgets, CarPlay</h3><p>Shortcuts, Siri and Spotlight for your channels, widgets and Live Activities, and audio or video in the car (video only when parked, on supported head units).</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🛠️</span><h3>Server admin</h3><p>Subscriptions, tuner inputs, networks, muxes, services and the live log. Channel Manager suggests tags, logos and merges of duplicates.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🗄️</span><h3>Multiple servers</h3><p>Find servers on your network with Bonjour, set a public address for when you are away, and sync through iCloud. Connects over HTSP or HTTP.</p></div>
   </div>
 </div></section>
 
 <section class="alt"><div class="wrap">
   <div class="split">
+    <div><span class="tag">Live TV</span><h2>Watch, rewind and record</h2>
+      <ul><li><b>Timeshift</b> pauses and rewinds live TV.</li><li><b>Switch channels</b> without leaving the player.</li><li><b>Picture in Picture</b> while you do something else.</li></ul></div>
+    <img class="first-on-phone" src="img/tvh/ipad-live.jpg" alt="Live TV playing on iPad, next to a programme page">
+  </div>
+  <div class="split">
+    <img src="img/tvh/ipad-2.jpg" alt="A programme page on iPad, with Play, Record and AutoRec">
+    <div><span class="tag">Recordings</span><h2>Record with one tap</h2>
+      <ul><li><b>Play, record or AutoRec</b> straight from the programme page.</li><li><b>See Again</b> finds the same title elsewhere.</li></ul></div>
+  </div>
+  <div class="split">
     <div><span class="tag">iPad</span><h2>Made to use the whole screen</h2>
-      <ul><li><b>Sidebars</b> for channels, recordings and status.</li><li><b>The guide</b> shows many channels and hours at once.</li><li><b>Record with one tap</b> from a programme page.</li></ul></div>
+      <ul><li><b>Sidebars</b> for channels, recordings and status.</li><li><b>The guide</b> shows many channels and hours at once.</li></ul></div>
     <img src="img/tvh/ipad-5.jpg" alt="The EPG guide on iPad">
   </div>
-  <div class="split" style="margin-top:56px">
+  <div class="split">
     <img src="img/tvh/ipad-3.jpg" alt="What is on now, on iPad">
     <div><span class="tag">Now</span><h2>See what is on right now</h2>
       <ul><li>Every channel’s current programme, with progress.</li><li>Search by title across the whole lineup.</li><li>Filter by tag or channel.</li></ul></div>
@@ -65,14 +77,18 @@
 </div></section>
 
 <section id="appletv"><div class="wrap">
-  <div style="text-align:center"><img src="img/tvh/icon-tv.png" alt="" style="width:96px;height:96px;border-radius:22px"></div>
-  <h2 style="margin-top:14px">TvhClient for Apple TV</h2>
+  <div class="center"><img class="badge-icon" src="img/tvh/icon.png" alt=""></div>
+  <h2>TvhClient for Apple TV</h2>
   <p class="sub">The big screen, done properly. The same tvheadend library, designed for the couch and the Siri Remote.</p>
-  <div class="grid">
-    <div class="card"><h3>Live TV on the big screen</h3><p>Channel grids with logos and what is on, a quick channel switcher and a full-screen player.</p></div>
-    <div class="card"><h3>Guide and recordings</h3><p>Browse the EPG, schedule recordings and play them, all by remote.</p></div>
-    <div class="card"><h3>Control it from your iPhone</h3><p>“Watch on TV” sends what you are watching to the Apple TV, and your iPhone becomes the remote.</p></div>
-    <div class="card"><h3>In sync</h3><p>Servers and playback positions follow you between iPhone, iPad and Apple TV through iCloud.</p></div>
+  <div class="grid four">
+    <div class="card"><span class="ic" aria-hidden="true">📺</span><h3>Live TV on the big screen</h3><p>Pause and rewind with timeshift. Press Up in the player for a channel row with a live preview.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🔲</span><h3>Multiview</h3><p>Watch two, three or four streams at the same time.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">⚡</span><h3>Predictive tuning</h3><p>Neighbouring channels start in the background, so changing channel is almost instant. Needs HTSP and plenty of tuners.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🗂️</span><h3>Channels your way</h3><p>A table, grids, scrolling rows or folders by tag. Busy tuners are marked, so you know why a channel may not start.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">⏺️</span><h3>Guide and recordings</h3><p>Record with one click, play recordings with seeking, and skip commercial breaks automatically or with a button.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🎛️</span><h3>Your remote, your layout</h3><p>Pick a preset or decide yourself what the Siri Remote does in the player.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">📱</span><h3>Control it from your iPhone</h3><p>“Watch on TV” sends what you are watching to the Apple TV, and your iPhone becomes the remote.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">☁️</span><h3>In sync</h3><p>Servers, track choices and resume positions follow you between iPhone, iPad and Apple TV through iCloud.</p></div>
   </div>
 </div></section>
 
@@ -92,8 +108,16 @@
   <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=G6DBJWV5LP36A"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" alt="Donate with PayPal"></a>
 </div></section>
 
+<section id="more"><div class="wrap">
+  <h2>More from the same desk</h2>
+  <div class="more">
+    <a href="/bismon/"><img src="/bismon/img/icon.png" alt=""><div><b>Bismon</b><span>SSH, files, Docker and remote screens for iPhone, iPad and Mac.</span></div></a>
+    <a href="/screenpane/"><img src="/screenpane/img/icon.svg" alt=""><div><b>ScreenPane</b><span>Your Mac’s screen, floating in your Steam Frame. Free and open source.</span></div></a>
+  </div>
+</div></section>
+
 <footer><div class="wrap">
-  © Luis Fernandes · <a href="https://github.com/zipleen/tvheadend-iphone-client/issues">Issues</a> · <a href="/privacy/">Privacy policy</a> · <a href="/bismon/">Also: Bismon, SSH and servers for iPhone, iPad and Mac</a><br>
+  © Luis Fernandes · <a href="https://github.com/zipleen/tvheadend-iphone-client/issues">Issues</a> · <a href="/privacy/">Privacy policy</a><br>
   App icon by Julio Costa Pinto. tvheadend is a trademark of its respective owners; TvhClient is an independent app.
 </div></footer>
 </body></html>

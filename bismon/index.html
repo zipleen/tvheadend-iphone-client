@@ -2,6 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6828780681">
 <title>Bismon – SSH, files, Docker and remote screens for iPhone, iPad and Mac</title>
 <meta name="description" content="Bismon puts your servers in your pocket: SSH terminals, your server files in the Files app, Docker, port forwarding, Tailscale and WireGuard, and remote screens.">
 <meta property="og:title" content="Bismon">
@@ -9,25 +10,25 @@
 <meta property="og:image" content="https://tvhclient.com/bismon/img/iphone-1-servers.jpg">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="../css/site.css">
-<style>:root{--acc:#f5b638;--acc2:#e8892b}.btn{color:#1a1204}.hero{background:radial-gradient(ellipse at top,rgba(245,182,56,.18),transparent 60%)}</style>
-</head><body>
+</head><body class="t-bismon">
 <nav><div class="wrap">
-  <a class="brand" href="#top"><img src="img/icon.png" alt="">Bismon</a>
+  <div class="apps"><a href="/"><img src="/img/tvh/icon.png" alt="">TvhClient</a><a href="/bismon/" class="on" aria-current="page"><img src="/bismon/img/icon.png" alt="">Bismon</a><a href="/screenpane/"><img src="/screenpane/img/icon.svg" alt="">ScreenPane</a></div>
   <span class="sp"></span>
-  <a class="l h" href="#features">Features</a>
-  <a class="l h" href="#mac">Mac</a>
-  <a class="l" href="mailto:info@tvhclient.com">Contact</a>
-  <a class="l h" href="/">TvhClient</a>
+  <a class="l" href="#features">Features</a>
+  <a class="l" href="#mac">Mac</a>
+  <a class="l" href="#contact">Contact</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
   <img class="icon" src="img/icon.png" alt="Bismon icon">
-  <h1>Bismon</h1>
-  <p class="lead">Your servers in your pocket. SSH terminals, your server files in the Files app, Docker, port forwarding and remote screens, in one app for iPhone, iPad and Mac.</p>
+  <br><span class="kicker">Bismon for iPhone, iPad and Mac</span>
+  <h1>Your servers, <span class="grad">in your pocket.</span></h1>
+  <p class="lead">SSH terminals, your server files in the Files app, Docker, port forwarding and remote screens, all in one app.</p>
   <div class="btns">
-    <a class="btn" href="mailto:info@tvhclient.com?subject=Bismon">Get in touch</a>
+    <a class="btn" href="https://apps.apple.com/app/bismon/id6828780681">Download on the App Store</a>
     <a class="btn o" href="#features">See what it does</a>
   </div>
+  <p class="req">Free. For iPhone and iPad (iOS 18 or later) and Mac. In English and Portuguese.</p>
   <div class="shots">
     <img src="img/iphone-1-servers.jpg" alt="The server list">
     <img src="img/iphone-5-terminal.jpg" alt="An SSH terminal with extra keys">
@@ -39,15 +40,15 @@
   <h2>Everything for your servers</h2>
   <p class="sub">No account, no ads, no tracking. Your servers, passwords and keys stay on your devices.</p>
   <div class="grid">
-    <div class="card"><h3>SSH terminal</h3><p>Tabs, keep-alive and automatic reconnect. tmux windows as tabs. Configurable extra keys, snippets and a password vault. Split view on iPad and Mac.</p></div>
-    <div class="card"><h3>Files app drives</h3><p>Your SFTP, WebDAV, SMB and NFS servers as drives in the Files app. Upload, rename, keep files offline, copy between servers.</p></div>
-    <div class="card"><h3>Docker and Proxmox</h3><p>Containers grouped by compose project with logs, shells and actions. Compose pull, up and upgrade. Proxmox VMs and containers.</p></div>
-    <div class="card"><h3>Server status</h3><p>Cards with CPU, memory and network. Load, uptime, every disk, and network per interface. Widget for Home and Lock Screen.</p></div>
-    <div class="card"><h3>Tailscale and WireGuard</h3><p>Run inside the app. No VPN profile. Choose a route per server, VNC or RDP computer.</p></div>
-    <div class="card"><h3>Port forwarding</h3><p>Local forwards through SSH with automatic reconnect and live status per rule.</p></div>
-    <div class="card"><h3>Remote screens</h3><p>VNC (Screen Sharing) and Remote Desktop (RDP) with touch gestures and a trackpad mode.</p></div>
-    <div class="card"><h3>SSH keys</h3><p>Generate Ed25519 keys or import OpenSSH keys. Install a key like <code>ssh-copy-id</code> and manage <code>authorized_keys</code>.</p></div>
-    <div class="card"><h3>Private browser</h3><p>Browse through a SOCKS or HTTP proxy, an SSH tunnel, or your Tailscale or WireGuard network.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">⌨️</span><h3>SSH terminal</h3><p>Tabs, keep-alive and automatic reconnect. tmux windows as tabs. Extra keys, snippets and a password vault. Up to four servers side by side on iPad.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🗂️</span><h3>Files and video</h3><p>SFTP, WebDAV, SMB and NFS servers as drives in the Files app. Stream videos with subtitles, edit remote files and copy between servers.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🐳</span><h3>Docker and Proxmox</h3><p>Containers grouped by compose project with logs, shells and actions. Compose pull, up, upgrade and down. Proxmox VMs and containers.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">📈</span><h3>Status and performance</h3><p>CPU, memory, network and disks. See in plain words what looks slow, with graphs and a process list. Home Screen widget.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🩺</span><h3>Network diagnostics</h3><p>Ping, traceroute, path MTU, port check, DNS, whois, iperf, local network scan and Bonjour browser.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🛡️</span><h3>Tailscale and WireGuard</h3><p>Run inside the app, with no system profile. Choose a route for each server and computer. Headscale works too.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🖥️</span><h3>Remote screens</h3><p>VNC with High Performance, HDR and sound, and Remote Desktop (RDP) for Windows. Touch gestures, trackpad mode and clipboard.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🔑</span><h3>Keys and tunnels</h3><p>Create or import SSH keys and manage <code>authorized_keys</code>. Local, remote and SOCKS forwarding, and jump hosts.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🧭</span><h3>Private browser</h3><p>Bookmarks and downloads, through a SOCKS or HTTP proxy, an SSH tunnel or your VPN network.</p></div>
   </div>
 </div></section>
 
@@ -55,10 +56,10 @@
   <div class="split">
     <div><span class="tag">Files</span><h2>Servers, right in Files</h2>
       <ul><li><b>SFTP, WebDAV, SMB 3 and NFS v3.</b></li><li>Open any file from any app that uses Files.</li><li>Large copies stream in small chunks, never whole files in memory.</li></ul></div>
-    <img src="img/iphone-2-files.jpg" alt="Files of a server" style="max-width:340px;justify-self:center">
+    <img class="phone" src="img/iphone-2-files.jpg" alt="Files of a server">
   </div>
-  <div class="split" style="margin-top:56px">
-    <img src="img/iphone-3-status.jpg" alt="Server status" style="max-width:340px;justify-self:center">
+  <div class="split">
+    <img class="phone" src="img/iphone-3-status.jpg" alt="Server status">
     <div><span class="tag">Status</span><h2>See how your servers are doing</h2>
       <ul><li><b>CPU, memory and disks</b> at a glance.</li><li>Opt-in per server.</li><li>Works with Linux and macOS servers.</li></ul></div>
   </div>
@@ -72,7 +73,7 @@
 
 <section class="alt"><div class="wrap">
   <h2>Private by design</h2>
-  <p class="sub">No account, no ads, no tracking. iCloud sync is optional and uses iCloud Keychain. Host keys are pinned on first use, and you are warned if one changes.</p>
+  <p class="sub">No account, no ads, no tracking. Lock the app with a passcode, Face ID or Touch ID. iCloud sync is optional and uses iCloud Keychain. Host keys are pinned on first use, and you are warned if one changes.</p>
   <div style="text-align:center">
     <span class="pill">SSH / SFTP</span><span class="pill">WebDAV</span><span class="pill">SMB 3</span><span class="pill">NFS v3</span><span class="pill">VNC</span><span class="pill">RDP</span><span class="pill">tmux</span><span class="pill">Docker</span><span class="pill">Proxmox VE</span><span class="pill">Tailscale</span><span class="pill">WireGuard</span>
   </div>
@@ -81,10 +82,18 @@
 <section id="contact"><div class="wrap donate">
   <h2>Questions, bugs, ideas</h2>
   <p>Bismon does not have a public issue tracker. Write to me and I will answer.</p>
-  <a class="btn" href="mailto:info@tvhclient.com?subject=Bismon">info@tvhclient.com</a>
+  <div class="btns"><a class="btn" href="mailto:info@tvhclient.com?subject=Bismon">info@tvhclient.com</a><a class="btn o" href="https://apps.apple.com/app/bismon/id6828780681">Download on the App Store</a></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>More from the same desk</h2>
+  <div class="more">
+    <a href="/"><img src="/img/tvh/icon.png" alt=""><div><b>TvhClient</b><span>Your tvheadend server on iPhone, iPad and Apple TV.</span></div></a>
+    <a href="/screenpane/"><img src="/screenpane/img/icon.svg" alt=""><div><b>ScreenPane</b><span>Your Mac’s screen, floating in your Steam Frame. Free and open source.</span></div></a>
+  </div>
 </div></section>
 
 <footer><div class="wrap">
-  © Luis Fernandes · <a href="/bismon/privacy/">Privacy policy</a> · <a href="/bismon/support/">Support</a> · <a href="/">Also: TvhClient, a tvheadend client for iPhone, iPad and Apple TV</a>
+  © Luis Fernandes · <a href="/bismon/privacy/">Privacy policy</a> · <a href="/bismon/support/">Support</a>
 </div></footer>
 </body></html>
